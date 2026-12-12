@@ -177,7 +177,7 @@ POSTS = [
 
 {SIG}
 {BASE} {YE}"""),
- dict(id="p41_excise_tobacco", day="2026-12-17", time="13:00", scene="excise", src=[S_206],
+ dict(id="p41_tobacco_price", day="2026-12-17", time="13:00", scene="excise", src=[S_206],
   title="تحديث ضريبي: السعر المعياري للتبغ – قرار 206/2026",
   tag=("تحديث ضريبي", "red"), h1='تبيع التبغ في محلك؟<br><em>حدٌّ أدنى للسعر المعياري</em>',
   sub="قرار جهاز الضرائب <span class=\"n\">206/2026</span> · الضريبة الانتقائية",
